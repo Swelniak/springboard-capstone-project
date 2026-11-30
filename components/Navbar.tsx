@@ -17,10 +17,11 @@ export default function Navbar() {
   return (
     <header className={styles.navbar}>
       <Link href="/" className={styles.logo}>
-        Save file
+        Save File
       </Link>
 
       <nav className={styles.links}>
+        <Link href="/search">Search</Link>
         {loading ? null : user ? (
           <>
             <Link href="/dashboard">My Library</Link>
