@@ -1,0 +1,113 @@
+.page {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+.back {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    color: #a0a0a0;
+}
+
+.back:hover {
+    color: inherit;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 40px) minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+}
+
+.cover {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image {
+    object-fit: cover;
+}
+
+.noCover {
+    color: #6b6b6b;
+}
+
+.title {
+    font-size: 2rem;
+    line-height: 1.2;
+}
+
+.year {
+    margin-top: 0.25rem;
+    color: #a0a0a0;
+}
+
+.facts {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.5rem 1rem;
+    margin-top: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.facts dt {
+    color: #a0a0a0;
+}
+
+.savePanel {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border: 1px dashed #2a2a2a;
+    border-radius: 8px;
+    color: #6b6b6b;
+    text-align: center;
+}
+
+.about {
+    margin-top: 2.5rem;
+    max-width: 75ch;
+}
+
+.about h2 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.description {
+    color: #cfcfcf;
+    line-height: 1.6;
+    white-space: pre-line;
+}
+
+.status {
+    margin: 3rem 0 1rem;
+    color: #a0a0a0;
+    text-align: center;
+}
+
+.retry {
+    display: block;
+    margin: 0 auto;
+    padding: 0.6rem 1.4rem;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+@media (max-width: 800px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+}    
