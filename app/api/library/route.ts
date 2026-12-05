@@ -2,7 +2,8 @@ import mongoose from "mongoose";
 import { connectDB } from "@/lib/db";
 import { getCurrentUserId } from "@/lib/auth";
 import { getGameDetails, RawgError } from "@/lib/rawg";
-import SavedGame, { isGameStatus } from "@/models/SavedGame";
+import { isGameStatus } from "@/lib/gameStatuses";
+import SavedGame from "@/models/SavedGame";
 
 type SaveGameBody = {
   rawgId?: unknown;

@@ -17,7 +17,7 @@
 
 .hero {
     display: grid;
-    grid-template-columns: minmax(0, 40px) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 480px) minmax(0, 1fr);
     gap: 2rem;
     align-items: start;
 }

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getGameDetails, RawgError } from "@/lib/rawg";
 import styles from "./game.module.css";
+import SaveGamePanel from "@/components/SaveGamePanel";
 
 async function loadGame(rawgId: string) {
   const id = Number(rawgId);
@@ -53,19 +54,19 @@ export default async function GamePage({
             {game.developers.length > 0 && (
               <>
                 <dt>Developer</dt>
-                <dd>{game.developers.join(",")}</dd>
+                <dd>{game.developers.join(", ")}</dd>
               </>
             )}
             {game.genres.length > 0 && (
               <>
                 <dt>Genres</dt>
-                <dd>{game.genres.join(",")}</dd>
+                <dd>{game.genres.join(", ")}</dd>
               </>
             )}
             {game.platforms.length > 0 && (
               <>
                 <dt>Platforms</dt>
-                <dd>{game.platforms.join(",")}</dd>
+                <dd>{game.platforms.join(", ")}</dd>
               </>
             )}
             {game.metacritic !== null && (
@@ -82,7 +83,7 @@ export default async function GamePage({
             )}
           </dl>
 
-          <div className={styles.savePanel}>Add to library coming soon</div>
+          <SaveGamePanel rawgId={game.rawgId} />
         </div>
       </section>
 

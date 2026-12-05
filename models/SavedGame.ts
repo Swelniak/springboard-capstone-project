@@ -1,17 +1,5 @@
 import mongoose, { Schema, type InferSchemaType, type Model } from "mongoose";
-
-export const GAME_STATUSES = [
-  "Want to Play",
-  "Playing",
-  "Completed",
-  "Dropped",
-] as const;
-
-export type GameStatus = (typeof GAME_STATUSES) [number];
-
-export function isGameStatus(value: unknown): value is GameStatus {
-  return GAME_STATUSES.includes(value as GameStatus);
-}
+import { GAME_STATUSES } from "@/lib/gameStatuses";
 
 const savedGameSchema = new Schema(
   {
