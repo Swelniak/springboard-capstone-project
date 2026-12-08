@@ -6,7 +6,7 @@ export default function GameError({ retry }: { error: unknown; retry: () => void
 {
     return (
         <main className={styles.page}>
-            <p className={styles.status}>We couldn&apso;t load this game right now.</p>
+            <p className={styles.status}>We couldn&apos;t load this game right now.</p>
             <button type="button" onClick={() => retry()} className={styles.retry}>
                 Try again
             </button>

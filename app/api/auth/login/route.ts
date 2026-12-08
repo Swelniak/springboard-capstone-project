@@ -44,6 +44,9 @@ export async function POST(request: Request) {
       id: user._id.toString(),
       username: user.username,
       email: user.email,
+      avatarUrl: user.avatarUrl,
+      bio: user.bio,
+      role: user.role,
     },
   });
 }

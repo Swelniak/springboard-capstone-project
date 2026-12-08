@@ -20,12 +20,22 @@
 
 .select {
   padding: 0.5rem 0.6rem;
-  border: 1px solid currentColor;
+  border: 1px solid #2a2a2a;
   border-radius: 6px;
-  background: none;
-  color: inherit;
+  background: #141414;
+  color: var(--foreground);
   font: inherit;
-  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.button {
+    padding: 0.55rem 1.1rem;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
 }
 
 .button:disabled {
