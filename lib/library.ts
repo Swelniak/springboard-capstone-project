@@ -33,3 +33,33 @@ export async function getLibrary(
     isFavorite: game.isFavorite,
   }));
 }
+
+export type LibraryGameDetails = LibraryGame & {
+  review: string;
+  notes: string;
+  hoursPlayed: number;
+};
+
+export async function getSavedGame(
+  userId: string,
+  rawgId: number,
+): Promise<LibraryGameDetails | null> {
+  await connectDB();
+
+  const game = await SavedGame.findOne({ user: userId, rawgId }).lean();
+  if (!game) return null;
+
+  return {
+    id: game.rawgId.toString(),
+    rawgId: game.rawgId,
+    title: game.title,
+    coverUrl: game.coverUrl,
+    genres: game.genres,
+    status: game.status as GameStatus,
+    rating: game.rating ?? null,
+    isFavorite: game.isFavorite,
+    review: game.review,
+    notes: game.notes,
+    hoursPlayed: game.hoursPlayed,
+  };
+}
