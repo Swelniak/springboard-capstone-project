@@ -4,6 +4,22 @@ import { getCurrentUserId } from "@/lib/auth";
 import { getGameDetails, RawgError } from "@/lib/rawg";
 import { isGameStatus } from "@/lib/gameStatuses";
 import SavedGame from "@/models/SavedGame";
+import { getLibrary } from "@/lib/library";
+
+export async function GET(request: Request) {
+  const userId = await getCurrentUserId();
+  if (!userId) {
+    return Response.json({ error: "Log in to see your library" }, { status: 401 });
+  }
+
+  const status = new URL(request.url).searchParams.get("status");
+  if (status !== null && !isGameStatus(status)) {
+    return Response.json({ error: "Status is not valid" }, { status: 400 });
+  }
+
+  const games = await getLibrary(userId, status);
+  return Response.json({ games });
+}
 
 type SaveGameBody = {
   rawgId?: unknown;

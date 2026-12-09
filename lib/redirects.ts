@@ -1,4 +1,4 @@
-const DEFAULT_REDIRECT = "/search";
+const DEFAULT_REDIRECT = "/dashboard";
 
 export function getSafeRedirect(next: string | null) {
   if (
