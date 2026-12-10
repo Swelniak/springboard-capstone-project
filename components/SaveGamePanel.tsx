@@ -97,6 +97,9 @@ export default function SaveGamePanel({ rawgId }: SaveGamePanelProps) {
           In your library:{" "}
           <span className={styles.status}>{savedGame.status}</span>
         </p>
+        <Link href={`/dashboard/${rawgId}`} className={styles.button}>
+          Edit
+        </Link>
       </div>
     );
   }

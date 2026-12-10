@@ -9,7 +9,7 @@ type LibraryCardProps = {
 
 export default function LibraryCard({ game }: LibraryCardProps) {
   return (
-    <Link href={`/games/${game.rawgId}`} className={styles.card}>
+    <Link href={`/dashboard/${game.rawgId}`} className={styles.card}>
       <div className={styles.cover}>
         {game.coverUrl ? (
           <Image
