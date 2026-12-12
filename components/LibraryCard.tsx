@@ -28,7 +28,7 @@ export default function LibraryCard({ game }: LibraryCardProps) {
         <h3 className={styles.title}>{game.title}</h3>
         <p className={styles.meta}>
           {game.status}
-          {game.rating !== null && ` . ${game.rating}*`}
+          {game.rating !== null && ` · ${game.rating}★`}
         </p>
       </div>
     </Link>

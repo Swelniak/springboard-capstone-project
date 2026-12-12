@@ -30,7 +30,7 @@ export default function GameCard({ game }: GameCardProps) {
         <h3 className={styles.title}>{game.title}</h3>
         <p className={styles.meta}>
           {year ?? "TBA"}
-          {game.genres.length > 0 && ` . ${game.genres.slice(0, 2).join(", ")}`}
+          {game.genres.length > 0 && ` · ${game.genres.slice(0, 2).join(", ")}`}
         </p>
       </div>
     </Link>
