@@ -22,6 +22,7 @@ export default function Navbar() {
 
       <nav className={styles.links}>
         <Link href="/search">Search</Link>
+        <Link href="/explore">Explore</Link>
         {loading ? null : user ? (
           <>
             <Link href="/dashboard">My Library</Link>

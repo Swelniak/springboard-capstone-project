@@ -46,6 +46,7 @@ const savedGameSchema = new Schema(
       trim: true,
       maxLength: [2000, "Review must be 2000 characters or fewer"],
     },
+    reviewHidden: { type: Boolean, default: false },
     notes: { type: String, default: "", trim: true },
     hoursPlayed: {
       type: Number,
