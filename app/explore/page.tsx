@@ -3,6 +3,8 @@ import Link from "next/link";
 import { connection } from "next/server";
 import { Suspense } from "react";
 import ExploreCard from "@/components/ExploreCard";
+import HideReviewButton from "@/components/HideReviewButton";
+import { isCurrentUserAdmin } from "@/lib/admin";
 import {
   getMostSaved,
   getRecentReviews,
@@ -34,10 +36,11 @@ async function ExploreContent() {
   // instead of being frozen when the site was built.
   await connection();
 
-  const [mostSaved, topRated, reviews] = await Promise.all([
+  const [mostSaved, topRated, reviews, viewerIsAdmin] = await Promise.all([
     getMostSaved(),
     getTopRated(),
     getRecentReviews(),
+    isCurrentUserAdmin(),
   ]);
 
   return (
@@ -101,6 +104,7 @@ async function ExploreContent() {
                   {review.rating !== null && ` · ${review.rating}★`}
                 </p>
                 <p className={styles.reviewText}>{review.review}</p>
+                {viewerIsAdmin && <HideReviewButton reviewId={review.id} />}
               </li>
             ))}
           </ul>
