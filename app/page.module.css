@@ -3,9 +3,8 @@
   max-width: 1100px;
   margin: 0 auto;
   padding: 2rem 1.5rem 4rem;
-  font-family: var(--font-crt), monospace;
-  color: var(--crt-green);
-  text-shadow: var(--crt-glow);
+  font-size-adjust: none;
+  text-shadow: var(--crt-glow); 
 }
 
 /* Thin dark lines over the whole screen, like an old CRT monitor.

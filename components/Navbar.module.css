@@ -6,9 +6,8 @@
     gap: 0.75rem 1rem;
     padding: 0.75rem 1.5rem;
     border-bottom: 1px solid var(--crt-dim);
-    font-family: var(--font-crt), monospace;
+    font-size-adjust: none;
     font-size: 1.35rem;
-    color: var(--crt-green);
     text-shadow: var(--crt-glow);
 }
 
