@@ -1,16 +1,13 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { VT323 } from "next/font/google";
 import "./globals.css";
 import { AuthProvider } from "@/components/AuthProvider";
 import Navbar from "@/components/Navbar";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+// A pixel font made to look like old terminal screens.
+const crtFont = VT323({
+  weight: "400",
+  variable: "--font-crt",
   subsets: ["latin"],
 });
 
@@ -22,12 +19,12 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+    <html lang="en" className={crtFont.variable}>
       <body>
         <AuthProvider>
           <Navbar />
           {children}
-          </AuthProvider>
+        </AuthProvider>
       </body>
     </html>
   );
