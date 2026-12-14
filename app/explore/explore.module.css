@@ -1,0 +1,88 @@
+.page {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.intro {
+  margin-top: 0.5rem;
+  color: #a0a0a0;
+}
+
+.section {
+  margin-top: 2.5rem;
+}
+
+.sectionTitle {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.reviews {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  list-style: none;
+}
+
+.review {
+  padding: 1rem;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+}
+
+.reviewMeta {
+  color: #a0a0a0;
+  font-size: 0.9rem;
+}
+
+.reviewMeta a {
+  color: var(--foreground);
+  font-weight: 600;
+}
+
+.reviewText {
+  margin-top: 0.5rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.hideButton {
+  margin-top: 0.75rem;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid #b04545;
+  border-radius: 6px;
+  background: none;
+  color: #e07070;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.hideButton:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.error {
+  margin-top: 0.5rem;
+  color: #e07070;
+  font-size: 0.85rem;
+}
+
+.message {
+  color: #a0a0a0;
+}
+
+.message a {
+  color: var(--foreground);
+  text-decoration: underline;
+}

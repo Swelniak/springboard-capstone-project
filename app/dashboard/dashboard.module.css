@@ -1,0 +1,52 @@
+.page {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+.heading {
+    margin-bottom: 1rem;
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.tab {
+    padding: 0.4rem 0.9rem;
+    border: 1px solid #2a2a2a;
+    border-radius: 999px;
+    color: #a0a0a0;
+    font-size: 0.9rem;
+}
+
+.tab:hover {
+    border-color: #6b6b6b;
+}
+
+.tab[aria-current="page"] {
+    border-color : var(--foreground);
+    background: var(--foreground);
+    color: var(--background);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.message {
+    margin: 1.5rem 0;
+    color: #a0a0a0;
+    text-align: center;
+}
+
+.message a {
+    color: var(--foreground);
+    text-decoration: underline;
+}

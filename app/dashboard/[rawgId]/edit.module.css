@@ -1,0 +1,62 @@
+.page {
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+.back {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    color: #a0a0a0;
+}
+
+.back:hover {
+    color: inherit;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.cover {
+    position: relative;
+    flex-shrink: 0;
+    width: 160px;
+    aspect-ratio: 16 / 9;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image {
+    object-fit: cover;
+}
+
+.noCover {
+    color: #6b6b6b;
+    font-size: 0.8 rem;
+}
+
+.title {
+    font-size: 1.5rem;
+    line-height: 1.2;
+}
+
+.gameLink {
+    display: inline-block;
+    margin-top: 0.35rem;
+    color: #a0a0a0;
+    font-size: 0.9rem;
+    text-decoration: underline;
+}
+
+.message {
+    color: #a0a0a0;
+}

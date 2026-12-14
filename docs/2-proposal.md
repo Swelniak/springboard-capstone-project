@@ -1,8 +1,15 @@
 # Capstone Step 2: Project Proposal
 
+> **Update after the build:** This is the proposal my mentor approved. Two things changed while I built it:
+>
+> - **Name:** GameLog was the working title. The finished app is called **Save File**.
+> - **Tech stack:** I planned React + Vite with an Express server. I built it with **Next.js** instead, to follow the course's Step 6 instructions. The front end and the API live in one app.
+>
+> A few smaller details changed too. "Favorite" is a checkbox on a saved game instead of a status. Custom lists, public profiles and stats are still future features. The [README](../README.md) describes the finished app.
+
 ## Project Name
 
-**GameLog**
+**Save File** ( working title: Gamelog)
 
 ## Project Summary
 
@@ -17,23 +24,22 @@ This project will use an external video game API for game data and my own backen
 The minimum viable version of GameLog is designed to be completed within the expected 45-65 hour capstone timeframe. The main focus will be user authentication, searching games through an external API, saving games to a personal list, updating game status, adding ratings/reviews, and displaying a user dashboard.
 
 Stretch goals such as public profiles, following other users, comments, and recommendation features will only be added if the core features are completed first.
+
 ---
 
 ## Tech Stack
 
-For this project, I plan to use the MERN stack.
+I first planned to use the MERN stack with React + Vite and Express. I built the app with Next.js instead, following the course's Step 6 instructions.
 
 ### Frontend
 
-* React
-* Vite
-* React Router
-* CSS or a UI styling library
+* React 19 with Next.js 16 (App Router)
+* TypeScript
+* CSS Modules
 
 ### Backend
 
-* Node.js
-* Express.js
+* Next.js route handlers (a REST API in the same app)
 
 ### Database
 
@@ -43,12 +49,16 @@ For this project, I plan to use the MERN stack.
 ### Authentication
 
 * User signup and login
-* Password hashing
-* JSON Web Tokens or session-based authentication
+* Password hashing with bcrypt
+* JSON Web Tokens in an httpOnly cookie
 
 ### External API
 
 * RAWG Video Games Database API
+
+### Testing
+
+* Vitest, React Testing Library and mongodb-memory-server
 
 ### Deployment
 
