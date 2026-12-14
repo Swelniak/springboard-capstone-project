@@ -150,5 +150,5 @@ These are planned for after the core features:
 
 | Method | Path | Auth | Purpose |
 |---|---|---|---|
-| GET | `/api/explore` | Public | Most-saved games, top-rated games and recent reviews across all users |
+| GET | `/api/explore` | Public | *Not built as a route: the Explore page reads the database on the server with `lib/explore.ts`.* Most-saved games, top-rated games and recent reviews |
 | PATCH | `/api/admin/reviews/:savedGameId` | **Admin only** (403 for other roles) | Hide a review that breaks the rules |

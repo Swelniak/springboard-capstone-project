@@ -39,6 +39,7 @@ erDiagram
         number rating "0.5 to 5 in half steps, or null"
         string review "up to 2000 characters"
         string notes "private, up to 5000 characters"
+        boolean reviewHidden "set by admin, default false"
         number hoursPlayed "0 or more"
         date startedAt "set when first Playing"
         date completedAt "set when Completed"
